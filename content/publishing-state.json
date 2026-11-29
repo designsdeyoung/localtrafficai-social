@@ -1778,7 +1778,8 @@
         "posting_key": "2026-11-29",
         "sequence": 70
       },
-      "asset_path": "content/assets/autopilot/2026-11-29.jpg"
+      "asset_path": "content/assets/autopilot/2026-11-29.jpg",
+      "image_url": "https://raw.githubusercontent.com/designsdeyoung/localtrafficai-social/d50eea4ff44f66beb8f89b265f7a58e997f9c818/content/assets/autopilot/2026-11-29.jpg"
     }
   }
 }
