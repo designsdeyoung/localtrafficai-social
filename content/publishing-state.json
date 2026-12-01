@@ -1783,6 +1783,28 @@
       "container_id": "18125498668908597",
       "media_id": "18042851963902334",
       "published_at": "2026-11-29T21:20:50.799Z"
+    },
+    "2026-11-30": {
+      "status": "prepared",
+      "created_at": "2026-12-01T03:56:22.971Z",
+      "post": {
+        "id": "evergreen-12",
+        "category": "Service area",
+        "title": "Be specific about where you work.",
+        "tips": [
+          "List the towns or neighborhoods you serve.",
+          "Explain any travel limits or service restrictions.",
+          "Avoid promising coverage you cannot deliver."
+        ],
+        "cta": "Save this and try it on your own business.",
+        "date": "2026-11-30",
+        "caption": "Be specific about where you work.\n\nList the towns or neighborhoods you serve.\nExplain any travel limits or service restrictions.\nAvoid promising coverage you cannot deliver.\n\nSave this and try it on your own business.\n\n#LocalTrafficAI #LocalBusiness #SmallBusinessMarketing",
+        "bank_index": 11,
+        "slot": "morning",
+        "posting_key": "2026-11-30",
+        "sequence": 71
+      },
+      "asset_path": "content/assets/autopilot/2026-11-30.jpg"
     }
   }
 }
