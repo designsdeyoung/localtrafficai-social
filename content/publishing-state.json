@@ -1809,6 +1809,28 @@
       "container_id": "18125640292908597",
       "media_id": "18140283274709532",
       "published_at": "2026-12-01T03:56:40.844Z"
+    },
+    "2026-12-03": {
+      "status": "prepared",
+      "created_at": "2026-12-03T15:55:22.542Z",
+      "post": {
+        "id": "evergreen-15",
+        "category": "Customer experience",
+        "title": "Your voicemail is part of marketing.",
+        "tips": [
+          "Call your business when nobody can answer.",
+          "State your name and how to leave a request.",
+          "Set a realistic expectation for the callback."
+        ],
+        "cta": "Explore LocalTrafficAI at the link in our bio.",
+        "date": "2026-12-03",
+        "caption": "Your voicemail is part of marketing.\n\nCall your business when nobody can answer.\nState your name and how to leave a request.\nSet a realistic expectation for the callback.\n\nExplore LocalTrafficAI at the link in our bio.\n\n#LocalTrafficAI #LocalBusiness #SmallBusinessMarketing",
+        "bank_index": 14,
+        "slot": "morning",
+        "posting_key": "2026-12-03",
+        "sequence": 74
+      },
+      "asset_path": "content/assets/autopilot/2026-12-03.jpg"
     }
   }
 }
