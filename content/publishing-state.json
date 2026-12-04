@@ -1835,6 +1835,28 @@
       "container_id": "18125911441908597",
       "media_id": "18114935957346641",
       "published_at": "2026-12-03T15:55:39.599Z"
+    },
+    "2026-12-04": {
+      "status": "prepared",
+      "created_at": "2026-12-04T21:30:12.872Z",
+      "post": {
+        "id": "evergreen-16",
+        "category": "Business profile",
+        "title": "Does your listing describe your real work?",
+        "tips": [
+          "Read the services shown on your profile.",
+          "Remove outdated offers or details.",
+          "Add accurate descriptions of current services."
+        ],
+        "cta": "Save this and try it on your own business.",
+        "date": "2026-12-04",
+        "caption": "Does your listing describe your real work?\n\nRead the services shown on your profile.\nRemove outdated offers or details.\nAdd accurate descriptions of current services.\n\nSave this and try it on your own business.\n\n#LocalTrafficAI #LocalBusiness #SmallBusinessMarketing",
+        "bank_index": 15,
+        "slot": "morning",
+        "posting_key": "2026-12-04",
+        "sequence": 75
+      },
+      "asset_path": "content/assets/autopilot/2026-12-04.jpg"
     }
   }
 }
