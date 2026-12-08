@@ -1915,7 +1915,7 @@
       "published_at": "2026-12-06T21:20:27.557Z"
     },
     "2026-12-07": {
-      "status": "container_created",
+      "status": "publishing",
       "created_at": "2026-12-08T03:00:54.427Z",
       "post": {
         "id": "evergreen-19",
