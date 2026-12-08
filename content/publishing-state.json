@@ -1913,6 +1913,28 @@
       "container_id": "18126242683908597",
       "media_id": "18157329583530538",
       "published_at": "2026-12-06T21:20:27.557Z"
+    },
+    "2026-12-07": {
+      "status": "prepared",
+      "created_at": "2026-12-08T03:00:54.427Z",
+      "post": {
+        "id": "evergreen-19",
+        "category": "Website basics",
+        "title": "Your homepage should answer three questions.",
+        "tips": [
+          "What service do you provide?",
+          "Where do you provide it?",
+          "How does someone contact you?"
+        ],
+        "cta": "Save this and try it on your own business.",
+        "date": "2026-12-07",
+        "caption": "Your homepage should answer three questions.\n\nWhat service do you provide?\nWhere do you provide it?\nHow does someone contact you?\n\nSave this and try it on your own business.\n\n#LocalTrafficAI #LocalBusiness #SmallBusinessMarketing",
+        "bank_index": 18,
+        "slot": "morning",
+        "posting_key": "2026-12-07",
+        "sequence": 78
+      },
+      "asset_path": "content/assets/autopilot/2026-12-07.jpg"
     }
   }
 }
