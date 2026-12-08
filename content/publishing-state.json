@@ -1915,7 +1915,7 @@
       "published_at": "2026-12-06T21:20:27.557Z"
     },
     "2026-12-07": {
-      "status": "prepared",
+      "status": "container_created",
       "created_at": "2026-12-08T03:00:54.427Z",
       "post": {
         "id": "evergreen-19",
@@ -1935,7 +1935,8 @@
         "sequence": 78
       },
       "asset_path": "content/assets/autopilot/2026-12-07.jpg",
-      "image_url": "https://raw.githubusercontent.com/designsdeyoung/localtrafficai-social/8fb890f17a0b0d24f6695ff184e107737349b95d/content/assets/autopilot/2026-12-07.jpg"
+      "image_url": "https://raw.githubusercontent.com/designsdeyoung/localtrafficai-social/8fb890f17a0b0d24f6695ff184e107737349b95d/content/assets/autopilot/2026-12-07.jpg",
+      "container_id": "18126359185908597"
     }
   }
 }
