@@ -2012,7 +2012,8 @@
         "posting_key": "2026-12-13",
         "sequence": 84
       },
-      "asset_path": "content/assets/autopilot/2026-12-13.jpg"
+      "asset_path": "content/assets/autopilot/2026-12-13.jpg",
+      "image_url": "https://raw.githubusercontent.com/designsdeyoung/localtrafficai-social/a6654698998ef90c0b609a595395cf23d6333f1c/content/assets/autopilot/2026-12-13.jpg"
     }
   }
 }
