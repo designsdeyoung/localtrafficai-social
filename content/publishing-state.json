@@ -2016,7 +2016,7 @@
       "image_url": "https://raw.githubusercontent.com/designsdeyoung/localtrafficai-social/a6654698998ef90c0b609a595395cf23d6333f1c/content/assets/autopilot/2026-12-13.jpg"
     },
     "2026-12-16": {
-      "status": "container_created",
+      "status": "publishing",
       "created_at": "2026-12-16T21:47:07.661Z",
       "post": {
         "id": "evergreen-28",
