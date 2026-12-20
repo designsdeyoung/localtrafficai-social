@@ -2118,6 +2118,28 @@
       "container_id": "18127657777908597",
       "media_id": "18083711600572691",
       "published_at": "2026-12-19T17:40:45.672Z"
+    },
+    "2026-12-20": {
+      "status": "prepared",
+      "created_at": "2026-12-20T17:49:10.200Z",
+      "post": {
+        "id": "evergreen-02",
+        "category": "Website basics",
+        "title": "Your phone number should be easy to find.",
+        "tips": [
+          "Open your homepage on a small screen.",
+          "Make the call button visible without a long scroll.",
+          "Tap it and confirm it dials the right number."
+        ],
+        "cta": "Save this and try it on your own business.",
+        "date": "2026-12-20",
+        "caption": "Your phone number should be easy to find.\n\nOpen your homepage on a small screen.\nMake the call button visible without a long scroll.\nTap it and confirm it dials the right number.\n\nSave this and try it on your own business.\n\n#LocalTrafficAI #LocalBusiness #SmallBusinessMarketing",
+        "bank_index": 1,
+        "slot": "morning",
+        "posting_key": "2026-12-20",
+        "sequence": 91
+      },
+      "asset_path": "content/assets/autopilot/2026-12-20.jpg"
     }
   }
 }
