@@ -2165,7 +2165,8 @@
         "posting_key": "2026-12-21",
         "sequence": 92
       },
-      "asset_path": "content/assets/autopilot/2026-12-21.jpg"
+      "asset_path": "content/assets/autopilot/2026-12-21.jpg",
+      "image_url": "https://raw.githubusercontent.com/designsdeyoung/localtrafficai-social/5f382cde6cb828a86eadafeb65faf744ae2abc0e/content/assets/autopilot/2026-12-21.jpg"
     }
   }
 }
