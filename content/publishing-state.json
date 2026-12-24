@@ -2222,6 +2222,28 @@
       "container_id": "18128094718908597",
       "media_id": "18137919631689683",
       "published_at": "2026-12-23T19:38:19.331Z"
+    },
+    "2026-12-24": {
+      "status": "prepared",
+      "created_at": "2026-12-24T19:33:33.615Z",
+      "post": {
+        "id": "evergreen-06",
+        "category": "AI visibility",
+        "title": "Make your business easier to understand.",
+        "tips": [
+          "Say what you do in plain language.",
+          "Name the areas you actually serve.",
+          "Keep your contact details easy to find."
+        ],
+        "cta": "Save this and try it on your own business.",
+        "date": "2026-12-24",
+        "caption": "Make your business easier to understand.\n\nSay what you do in plain language.\nName the areas you actually serve.\nKeep your contact details easy to find.\n\nSave this and try it on your own business.\n\n#LocalTrafficAI #LocalBusiness #SmallBusinessMarketing",
+        "bank_index": 5,
+        "slot": "morning",
+        "posting_key": "2026-12-24",
+        "sequence": 95
+      },
+      "asset_path": "content/assets/autopilot/2026-12-24.jpg"
     }
   }
 }
