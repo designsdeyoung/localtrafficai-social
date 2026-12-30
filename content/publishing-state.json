@@ -2380,7 +2380,7 @@
       "published_at": "2026-12-29T20:49:57.119Z"
     },
     "2026-12-30": {
-      "status": "container_created",
+      "status": "publishing",
       "created_at": "2026-12-30T23:46:15.890Z",
       "post": {
         "id": "evergreen-12",
