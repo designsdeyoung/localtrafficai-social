@@ -2451,7 +2451,8 @@
         "posting_key": "2027-01-01",
         "sequence": 103
       },
-      "asset_path": "content/assets/autopilot/2027-01-01.jpg"
+      "asset_path": "content/assets/autopilot/2027-01-01.jpg",
+      "image_url": "https://raw.githubusercontent.com/designsdeyoung/localtrafficai-social/6fd966924da6b81a2d3eb98061cafe99baa0e01e/content/assets/autopilot/2027-01-01.jpg"
     }
   }
 }
